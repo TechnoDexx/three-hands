@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "three-hands",
+  "version": "1.0.0",
+  "title": "Invisible Interlocutor (Незримый собеседник)",
+  "description": "Команда из трёх ИИ-агентов (Первый, Программист, Мыслитель) с общим уставом и Коридором «Вопрос — Ответ». Демонстрация архитектуры: роли, границы, асинхронный обмен и живое общение с человеком.",
+  "category": "productivity",
+  "icon": "./assets/app-icon.svg",
+  "author": {
+    "name": "Igor"
+  },
+  "homepageUrl": "https://github.com/TechnoDexx/three-hands",
+  "sourceUrl": "https://github.com/TechnoDexx/three-hands",
+  "tags": ["agents", "team", "workflow", "communication"],
+  "prompts": [],
+  "userConfig": {}
+}
